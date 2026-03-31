@@ -15,6 +15,7 @@ use rmcp::{transport::stdio, ServiceExt};
 /// Command line arguments
 #[derive(Parser, Debug)]
 #[command(name = "rbdc-mcp")]
+#[command(version = env!("CARGO_PKG_VERSION"))]
 #[command(about = "RBDC MCP Server - Provides SQL query and modification tools")]
 struct Args {
     /// Database connection URL
